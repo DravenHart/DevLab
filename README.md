@@ -1,23 +1,22 @@
 # DevLab
 
-**Laboratório pessoal de engenharia de software**
+**Personal software engineering lab**
 
-Espaço para experimentar ideias, estudar algoritmos e construir pequenos protótipos com foco em fundamentos e qualidade de código.
+A space to experiment with ideas, study algorithms and build small prototypes with a focus on programming fundamentals and code quality.
 
-## Trilhas de estudo
+## Learning tracks
 
-- Lógica e estruturas de dados.
-- Algoritmos e análise de complexidade.
-- Testes automatizados e depuração.
-- Git, arquitetura e boas práticas.
+- Programming logic and data structures.
+- Algorithms and complexity analysis.
+- Automated testing and debugging.
+- Git, software architecture and best practices.
 
-## Organização planejada
+## Planned structure
 
-| Diretório | Conteúdo |
+| Directory | Contents |
 | --- | --- |
-| `algorithms/` | Exercícios de algoritmos |
-| `experiments/` | Protótipos e experimentos |
-| `notes/` | Notas técnicas e decisões |
+| `algorithms/` | Algorithm exercises |
+| `experiments/` | Prototypes and experiments |
+| `notes/` | Technical notes and decisions |
 
-O laboratório está sendo iniciado. Os exercícios serão adicionados conforme forem realizados e testados.
-
+The lab is in its initial stage. Exercises will be added as they are completed and tested.
